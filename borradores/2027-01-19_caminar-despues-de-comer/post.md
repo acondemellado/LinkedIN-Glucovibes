@@ -1,0 +1,28 @@
+# Borrador · Caminar después de comer: el momento importa
+Estado: BORRADOR · Buffer (borrador) 6b0ebfc0ae63d4b0f7cf764a · creado directamente en Buffer el 01/12/2026 13:38 (hora de Madrid), fuera del flujo de borradores (no hay email ni carpeta previa); detectado y sincronizado desde Buffer el 01/12/2026. El borrador de Buffer tiene fecha martes 19/01/2027 08:30 sin estar programado. Sin imagen en Buffer (IMAGEN PENDIENTE: no se programa sin infografía). Pendiente de OK. Texto publicado: texto_final.txt (manda sobre la sección «Texto»).
+CTA: NO · Nota: Mismo caso que el reel de Instagram del 02/12/2026 (Buffer 6b0dbe2a2d23d9dedf5f55fb: desayuno de fruta con avena, paseo 20 min después, de 103 a <70 mg/dl). Cita Sports Medicine 2022 (2-5 min de caminata) y Diabetologia 2016 (10 min tras cada comida vs 30 min al día, diabetes tipo 2).
+
+## Texto
+
+Comes, vuelves a la mesa, abres el portátil… y a las 16:00 estás luchando contra los párpados. ¿Te suena?
+
+Uno de los hábitos más sencillos y con más impacto que vemos en Glucovibes es caminar después de comer. Pero hay un detalle que casi nadie tiene en cuenta: el momento.
+
+Ejemplo real de nuestra comunidad: un usuario desayunó fruta con avena y salió a caminar 20 minutos después.
+→ Al empezar el paseo, su glucosa estaba en 103 mg/dl.
+→ 35 minutos después, por debajo de 70 mg/dl.
+
+Una caída brusca, justo lo contrario de lo que buscaba.
+
+Lo que pasa por dentro:
+→ Cuando empezó a andar, su cuerpo ya había liberado insulina para gestionar el desayuno. Y los músculos activos empezaron a retirar glucosa por su cuenta. Dos vías a la vez, y la glucosa cae de golpe.
+→ Si el paseo empieza justo al terminar, el músculo usa la glucosa a medida que llega, y el cuerpo necesita menos insulina para el mismo plato.
+→ No hace falta una gran caminata. Un metaanálisis encontró que incluso 2 a 5 minutos de caminata suave después de comer reducen la subida de glucosa frente a quedarse sentado (Sports Medicine, 2022). Y en personas con diabetes tipo 2, repartir la caminata en 10 minutos tras cada comida fue más eficaz que un único paseo de 30 minutos al día (Diabetologia, 2016).
+
+A tener en cuenta:
+• Es la curva de una persona. La tuya puede ser distinta.
+• No siempre se puede salir a la calle. Subir y bajar escaleras, hacer la llamada de pie o ir caminando a por el café también cuenta.
+
+Mi propuesta para este año: la reunión de después de comer, caminando. Cuanto más cerca del último bocado, mejor. Tu glucosa, tu energía de la tarde y tu equipo lo van a notar.
+
+¿Cuál es tu primera media hora después de comer?
