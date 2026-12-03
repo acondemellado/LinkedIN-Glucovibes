@@ -1,0 +1,26 @@
+# Borrador · ¿Se puede saber cómo te va a sentar una comida antes de comerla?
+Estado: BORRADOR · Buffer (borrador) 6b117b970e91d24230d2182e · creado directamente en Buffer el 03/12/2026 15:24 (hora de Madrid), fuera del flujo de borradores (no hay email ni carpeta previa); detectado y sincronizado desde Buffer el 03/12/2026. El borrador de Buffer tiene fecha jueves 14/01/2027 08:30 sin estar programado. Sin imagen en Buffer (IMAGEN PENDIENTE: no se programa sin infografía). Pendiente de OK. Texto publicado: texto_final.txt (manda sobre la sección «Texto»).
+CTA: NO · Nota: mismo caso que el post de Instagram 38_predecir-curva-sin-sensor (Buffer 6b0d5ce359062811af71a773, aparcado hasta el 02/01/2027 para el 16/01/2027): predicción de la app (Glucoscore alto, +18 mg/dl, pico ~30 min, ISP 78 %) frente a la medición (78 → 106 mg/dl, pico ~25 min, Glucoscore 8). Cita Cell 2015 (estudio de 800 personas). La fecha de Buffer (jueves 14/01 08:30) no coincide con las horas del calendario (jueves 17:48); la fija la cola al programarse.
+
+## Texto
+
+¿Se puede saber cómo te va a sentar una comida antes de comerla? Es la pregunta que más me hacen cuando enseño Glucovibes. Y la mejor forma de responderla es con datos.
+
+Ejemplo real de nuestra comunidad: un usuario apuntó su desayuno en la app antes de comer, y después lo midió con un sensor de glucosa.
+→ Predicción de la app: Glucoscore alto, subida de unos 18 mg/dl con el pico hacia los 30 minutos y una saciedad esperada (ISP) del 78 %.
+→ Lo que midió el sensor: de 78 a 106 mg/dl, pico hacia los 25 minutos y un Glucoscore de 8.
+
+Misma nota. Mismo momento del pico. Misma forma suave. La subida real fue algo mayor (+28 frente a +18), pero las dos quedan lejos de los picos que disparan la insulina.
+
+Lo que pasa por dentro:
+→ La respuesta glucémica a una comida no depende solo de los hidratos. Cuentan la proteína, la grasa, la fibra, el orden, la hora… y la persona. En un estudio con 800 personas, la misma comida provocó respuestas muy distintas entre individuos, y un algoritmo que tenía en cuenta esos factores predijo mejor la curva que el simple recuento de hidratos (Cell, 2015).
+→ El sensor te dice lo que ya ha pasado. La predicción te deja decidir antes de que pase. Cuando ambas coinciden, sabes que puedes fiarte de la segunda.
+→ Y la saciedad importa tanto como la glucosa: una comida que te sacia evita ir picando toda la mañana, que es justo lo que hace difícil gestionar el peso y mantener la energía estable.
+
+A tener en cuenta:
+• Es la comparación de una comida y una persona. La respuesta varía entre personas, y por eso la app afina la predicción con tus datos.
+• La predicción no es un diagnóstico: es una guía para decidir mejor qué y cómo comes.
+
+Mi propuesta: antes de tu próxima comida, mira tres cosas. Glucoscore esperado, pico previsto y saciedad. Si algo no te convence, cambia el plato, no esperes a arrepentirte.
+
+¿Te fiarías de una predicción así para decidir qué comer?
