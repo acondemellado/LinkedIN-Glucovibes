@@ -1,9 +1,9 @@
 # Instrucciones de publicaciones · LinkedIn de Alberto Conde Mellado, Ph.D.
 
-Versión 1.12 · 07/11/2026 (titulares de imagen sencillos y humanos, sin preguntas-reto; seguimiento diario de comentarios). Antes: 1.11 · 06/11/2026 (días de publicación alternos lunes-jueves / martes-viernes y corrección de erratas en Buffer, a petición de Alberto). Antes: 1.10 · 06/11/2026 (2 posts por semana y CTA en 1 de cada 4). Antes: 1.9 · 04/11/2026 (cola de borradores y tope de 4 en Buffer). Documento de referencia para las tareas automáticas. Sustituye al traspaso de ChatGPT y a las instrucciones del proyecto SYNC2 de ChatGPT.
+Versión 1.13 · 13/12/2026 (el CTA ya no se centra solo en SYNC²: todo lo que Glucovibes puede hacer por una persona). Antes: 1.12 · 07/11/2026 (titulares de imagen sencillos y humanos, sin preguntas-reto; seguimiento diario de comentarios). Antes: 1.11 · 06/11/2026 (días de publicación alternos lunes-jueves / martes-viernes y corrección de erratas en Buffer, a petición de Alberto). Antes: 1.10 · 06/11/2026 (2 posts por semana y CTA en 1 de cada 4). Antes: 1.9 · 04/11/2026 (cola de borradores y tope de 4 en Buffer). Documento de referencia para las tareas automáticas. Sustituye al traspaso de ChatGPT y a las instrucciones del proyecto SYNC2 de ChatGPT.
 
 ## 1. Propósito
-Posicionar a Alberto como referente en salud metabólica y en coaching de excelencia, vitalidad y longevidad, aplicados al rendimiento laboral y a la salud. El contenido construye credibilidad; no es publicidad. SYNC² by Glucovibes es una oferta, no la firma de cada post.
+Posicionar a Alberto como referente en salud metabólica y en coaching de excelencia, vitalidad y longevidad, aplicados al rendimiento laboral y a la salud. El contenido construye credibilidad; no es publicidad. **Decisión de Alberto (13/12/2026): «no nos centremos solo en SYNC², sino en todo lo que Glucovibes puede hacer por una persona».** SYNC² es una oferta más, no la firma de cada post.
 
 ## 2. Fuente de contenido
 - **Fuente principal:** las publicaciones de Instagram de Glucovibes. Están en el repo https://github.com/acondemellado/Glucovibes-Posts (carpetas `NN_tema/` con `post.json`, `curvas.png`, slides y `CALENDARIO.md`) y en Buffer (organización «My organization», canal de Instagram «glucovibes», id 6ad8809e778b240e2f78499d). Lo que está publicado o programado en Instagram está aprobado por Alberto. Instagram va por delante, así que se adapta su contenido a LinkedIn, ya publicado o programado.
@@ -23,11 +23,16 @@ El arranque del texto conecta con el titular-reto de la imagen (la misma escena 
 Extensión: 1.200-1.900 caracteres. Sin hashtags en exceso (0-3). Frases cortas, legibles en móvil.
 
 ## 4. CTA: uno de cada 4 posts
-- **Decisión de Alberto (06/11/2026):** solo 1 de cada 4 posts lleva CTA (antes, 1 por semana con 3 posts). Tras un post con CTA, los 3 siguientes van sin CTA. El texto del CTA:
-  > Estos aspectos los trabajamos en el programa SYNC² by Glucovibes, tanto en los programas colectivos como en los individuales. ¿Quieres conocer el programa completo? Escríbeme o deja SYNC2 en los comentarios y seguimos desde ahí.
-  (Se puede variar la redacción manteniendo esos elementos.)
-- Los demás: sin SYNC², sin «escríbeme», sin enlaces comerciales.
-- Glucovibes en los posts sin CTA: solo como fuente de datos («una usuaria de Glucovibes lo midió…»), nunca como venta.
+- **Decisión de Alberto (06/11/2026):** solo 1 de cada 4 posts lleva CTA. Tras un post con CTA, los 3 siguientes van sin CTA.
+- **Qué se ofrece (Alberto, 13/12/2026: «no nos centremos solo en SYNC², sino en todo lo que Glucovibes puede hacer por una persona»):** el CTA ya no es siempre SYNC². Elige lo que mejor encaje con el tema del post y ve rotando entre posts con CTA:
+  - **Medir tu propia respuesta:** los kits Glucovibes para ver tus curvas reales (cómo te afectan tus comidas, tus horarios, el ejercicio o el descanso).
+  - **La app Glucovibes:** predicción de cómo te va a sentar una comida antes de comerla (Glucoscore, pico previsto, saciedad), objetivos diarios como la fibra.
+  - **Membresía mensual:** analíticas organizadas por sistemas, con recomendaciones y tu histórico.
+  - **Planes y acompañamiento individual** de Glucovibes.
+  - **SYNC² by Glucovibes:** el programa de 10 semanas, individual o para equipos (sigue siendo la opción para empresas y equipos).
+  Formato: una o dos frases al cierre, en lenguaje llano, con la invitación a escribir a Alberto (o a probar Glucovibes). Ejemplos: «Si quieres ver cómo te afecta a ti, con Glucovibes puedes medirlo en tu propia curva. Escríbeme y te cuento cómo.» · «Estos aspectos los trabajamos en SYNC² by Glucovibes, en formato individual o en equipo. Escríbeme o deja SYNC2 en los comentarios y seguimos desde ahí.»
+- Los demás: sin venta, sin «escríbeme», sin enlaces comerciales. El cierre suave («Podemos ayudarte a conocerlo», «no tienes más que probar Glucovibes») no cuenta como CTA (ver 8b).
+- Glucovibes en los posts sin CTA: como fuente de datos y de casos reales, nunca como venta.
 
 ## 5. Rigor
 - Cifras de casos reales exactamente como figuran en el repo de Instagram (revisa `nota_revision` en `post.json`).
