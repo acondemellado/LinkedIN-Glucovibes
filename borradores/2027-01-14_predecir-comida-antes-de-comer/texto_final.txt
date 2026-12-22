@@ -1,10 +1,10 @@
 ¿Se puede saber cómo te va a sentar una comida antes de comerla? Es la pregunta que más me hacen cuando enseño Glucovibes. Y la mejor forma de responderla es con datos.
 
-Ejemplo real de nuestra comunidad: un usuario apuntó su desayuno en la app antes de comer, y después lo midió con un sensor de glucosa.
-→ Predicción de la app: Glucoscore alto, subida de unos 18 mg/dl con el pico hacia los 30 minutos y una saciedad esperada (ISP) del 78 %.
-→ Lo que midió el sensor: de 78 a 106 mg/dl, pico hacia los 25 minutos y un Glucoscore de 8.
+Ejemplo real de nuestra comunidad: un usuario miró en la app un curry de garbanzos con verdura antes de comerlo, y después lo midió con un sensor de glucosa.
+→ Predicción de la app: Glucoscore intermedio, una subida de entre 15 y 40 mg/dl con el pico entre los 30 y los 45 minutos, y una saciedad esperada (ISP) del 41 %.
+→ Lo que midió el sensor: de 81 a 127 mg/dl, pico hacia los 25 minutos y un Glucoscore de 7.
 
-Misma nota. Mismo momento del pico. Misma forma suave. La subida real fue algo mayor (+28 frente a +18), pero las dos quedan lejos de los picos que disparan la insulina.
+La nota, parecida: ni buena ni mala. La forma, la misma: sube, baja y a la hora ya está cerca de donde empezó. La subida real fue algo mayor (+46 frente a un máximo previsto de 40) y el pico llegó un poco antes.
 
 Lo que pasa por dentro:
 → La respuesta glucémica a una comida no depende solo de los hidratos. Cuentan la proteína, la grasa, la fibra, el orden, la hora… y la persona. En un estudio con 800 personas, la misma comida provocó respuestas muy distintas entre individuos, y un algoritmo que tenía en cuenta esos factores predijo mejor la curva que el simple recuento de hidratos (Cell, 2015).
