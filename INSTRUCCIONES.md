@@ -223,6 +223,9 @@ Ediciones al publicar a mano del 15/12/2026 (regala salud 2027) y petición por 
 - **Párrafos más compactos:** juntó frases cortas en bloques, con menos líneas en blanco entre ellas.
 - **Un mensaje especial no se pisa (Alberto, 15/12/2026: «Mejor no publicar más en linkedin esta semana, mantengamos el mensaje enviado hoy»):** cuando Alberto publique a mano un post de oferta o un anuncio, no programes otro post de LinkedIn esa misma semana; mueve los programados de esa semana al siguiente hueco del calendario y avísale en su hilo. Si no está claro si un post suyo es de este tipo, pregúntaselo antes de programar en esa semana.
 
+Cambios pedidos por email el 24/12/2026 (predecir la comida):
+- **El texto cuenta lo que se ve en la imagen (Alberto, 24/12/2026: «Siempre tiene que haber coherencia entre el texto y las imágenes»):** plato, momento del día, cifras y forma de la curva salen de las capturas que se publican, y se repasa el texto entero, no solo el párrafo del caso. «apuntó su desayuno… evita ir picando toda la mañana» → «miró en la app su comida, un curry de garbanzos… evita ir picando entre horas». Si la curva muestra algo que el texto calla (una segunda subida), se cuenta.
+
 ## 8c. Comentarios en los posts (seguimiento diario; decisión de Alberto, 07/11/2026)
 - Alberto quiere responder él mismo a los comentarios. Cada día, la tarea «LinkedIn · comentarios por responder» revisa **solo los posts publicados por este flujo** (los de `borradores/` que salieron por Buffer, via «buffer») de los últimos 21 días y le envía UN email (desde alberto@glucovibes.com a acondemellado@gmail.com) con los comentarios que no ha contestado. Si no hay ninguno pendiente, no envía nada.
 - **Fuera de la supervisión (Alberto, 07/11/2026):** los posts que Alberto publica directamente en LinkedIn (en Buffer aparecen con via «network», p. ej. el del día del donut o el de MEDICA) y los comentarios que él hace en posts de otros.

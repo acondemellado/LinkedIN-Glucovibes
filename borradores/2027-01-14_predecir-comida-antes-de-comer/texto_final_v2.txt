@@ -1,0 +1,20 @@
+¿Se puede saber cómo te va a sentar una comida antes de comerla? Es la pregunta que más me hacen cuando enseño Glucovibes. Y la mejor forma de responderla es con datos.
+
+Ejemplo real de nuestra comunidad: un usuario miró en la app un curry de garbanzos con verdura antes de comerlo, y después lo midió con un sensor de glucosa.
+→ Predicción de la app: Glucoscore intermedio, una subida de entre 15 y 40 mg/dl con el pico entre los 30 y los 45 minutos, y una saciedad esperada (ISP) del 41 %.
+→ Lo que midió el sensor: de 81 a 127 mg/dl, pico hacia los 25 minutos y un Glucoscore de 7.
+
+La nota, parecida: ni buena ni mala. La forma, la misma: sube, baja y a la hora ya está cerca de donde empezó. La subida real fue algo mayor (+46 frente a un máximo previsto de 40) y el pico llegó un poco antes.
+
+Lo que pasa por dentro:
+→ La respuesta glucémica a una comida no depende solo de los hidratos. Cuentan la proteína, la grasa, la fibra, el orden, la hora… y la persona. En un estudio con 800 personas, la misma comida provocó respuestas muy distintas entre individuos, y un algoritmo que tenía en cuenta esos factores predijo mejor la curva que el simple recuento de hidratos (Cell, 2015).
+→ El sensor te dice lo que ya ha pasado. La predicción te deja decidir antes de que pase. Cuando ambas coinciden, sabes que puedes fiarte de la segunda.
+→ Y la saciedad importa tanto como la glucosa: una comida que te sacia evita ir picando toda la mañana, que es justo lo que hace difícil gestionar el peso y mantener la energía estable.
+
+A tener en cuenta:
+• Es la comparación de una comida y una persona. La respuesta varía entre personas, y por eso la app afina la predicción con tus datos.
+• La predicción no es un diagnóstico: es una guía para decidir mejor qué y cómo comes.
+
+Mi propuesta: antes de tu próxima comida, mira tres cosas. Glucoscore esperado, pico previsto y saciedad. Si algo no te convence, cambia el plato, no esperes a arrepentirte.
+
+¿Te fiarías de una predicción así para decidir qué comer?
