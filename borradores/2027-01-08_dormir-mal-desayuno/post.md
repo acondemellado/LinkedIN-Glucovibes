@@ -1,5 +1,5 @@
 # Borrador · El mismo desayuno, según cómo duermas
-Estado: BORRADOR · Buffer (borrador) 6b2de0ac6a8dfd2bf79c916a · creado el 25/12/2026 por la tarea «LinkedIn · reponer cola de borradores» · pendiente de OK de Alberto · CTA: NO · Imagen: infografia.png
+Estado: PROGRAMADO · Buffer 6b2de0ac6a8dfd2bf79c916a · viernes 08/01/2027 14:20 · APROBADO el 25/12/2026 (OK al punto 2 del email único del 25/12, que confirma la tostada con aguacate) · programado el 25/12/2026 por la tarea de sincronización; va antes que «predecir la comida», aprobado en el mismo email, porque continúa la cena tarde del martes 05/01 · creado el 25/12/2026 por la tarea «LinkedIn · reponer cola de borradores» · CTA: NO · Imagen: infografia.png
 Ref: 2027-01-08_dormir-mal-desayuno
 Fecha propuesta: viernes 08/01/2027 14:20 (semana del 4/1, de martes y viernes; el martes 5/1 08:45 lo ocupa la cena tarde, programada; orientativa: con el OK entra en la cola y se programa en el primer hueco libre) · Pilar: aprende tu metabolismo / descanso · Serie de la semana: la noche y tu glucosa (martes, la cena tarde; viernes, el desayuno tras dormir mal) · CTA: NO (la cena tarde del 5/1 lleva CTA; faltan 3 posts sin CTA) · Plantilla: P1 (misma persona y mismo desayuno, distinta noche) + curvas reales redibujadas
 Fuente Glucovibes: Glucovibes-Posts/28_dormir-mal-vs-bien (publicado en Instagram el martes 22/12/2026 19:30, Buffer 6af1761e7522f65ac0c80331).
@@ -45,5 +45,5 @@ Mi propuesta: el día que hayas dormido mal, cuida un poco más el desayuno. Que
 - Imagen: foto ilustrativa generada en ChatGPT + curvas reales; sin chip.
 
 ## A confirmar
-- El desayuno: en la gráfica original se ve un icono que parece una tostada con aguacate, y así es la foto. Si era otra cosa, se cambia la foto. El texto no nombra el alimento.
+- (Confirmado por Alberto el 25/12/2026.) El desayuno: en la gráfica original se ve un icono que parece una tostada con aguacate, y así es la foto. Si era otra cosa, se cambia la foto. El texto no nombra el alimento.
 - La frase «Hace unos días os hablaba de cenar tarde» vale si la cena tarde sale antes (programada el martes 05/01).
