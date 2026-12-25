@@ -1,5 +1,5 @@
 # Borrador · El mismo desayuno, según cómo duermas
-Estado: BORRADOR · Buffer (borrador) @@ID@@ · creado el 25/12/2026 por la tarea «LinkedIn · reponer cola de borradores» · pendiente de OK de Alberto · CTA: NO · Imagen: infografia.png
+Estado: BORRADOR · Buffer (borrador) 6b2de0ac6a8dfd2bf79c916a · creado el 25/12/2026 por la tarea «LinkedIn · reponer cola de borradores» · pendiente de OK de Alberto · CTA: NO · Imagen: infografia.png
 Ref: 2027-01-08_dormir-mal-desayuno
 Fecha propuesta: viernes 08/01/2027 14:20 (semana del 4/1, de martes y viernes; el martes 5/1 08:45 lo ocupa la cena tarde, programada; orientativa: con el OK entra en la cola y se programa en el primer hueco libre) · Pilar: aprende tu metabolismo / descanso · Serie de la semana: la noche y tu glucosa (martes, la cena tarde; viernes, el desayuno tras dormir mal) · CTA: NO (la cena tarde del 5/1 lleva CTA; faltan 3 posts sin CTA) · Plantilla: P1 (misma persona y mismo desayuno, distinta noche) + curvas reales redibujadas
 Fuente Glucovibes: Glucovibes-Posts/28_dormir-mal-vs-bien (publicado en Instagram el martes 22/12/2026 19:30, Buffer 6af1761e7522f65ac0c80331).
